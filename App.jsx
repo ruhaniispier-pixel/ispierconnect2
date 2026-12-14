@@ -1,8 +1,7 @@
 
 import { useState, useEffect, useCallback } from "react";
 import "./App.css";
-import { supabase } from "./lib/supabase";
-
+import { supabase } from "./supabase";
 const authInputStyle = {
   width: "100%",
   padding: "13px",
